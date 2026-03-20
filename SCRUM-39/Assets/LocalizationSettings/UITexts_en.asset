@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UITexts_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 94716aedc97d3804c8a80c43885d823b, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 216942940160
+    m_Localized: PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 396400431104
+    m_Localized: LOAD GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 563140792320
+    m_Localized: OPTIONS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1304278503424
+    m_Localized: CREDITS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1371622248448
+    m_Localized: EXIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1511212879872
+    m_Localized: AUDIO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1513691713536
+    m_Localized: GRAPHICS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1514564128768
+    m_Localized: CONTROLS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1515407183872
+    m_Localized: General
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1516308959232
+    m_Localized: APPLY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1518489997312
+    m_Localized: CANCEL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1519395966976
+    m_Localized: BACK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1524131336192
+    m_Localized: Discard and exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1522080321536
+    m_Localized: Apply and exit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1521207906304
+    m_Localized: Unapplied changes. What do you want?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 598113661128704
+    m_Localized: "Special Thanks \r\nTo everyone who answered the survey.\r\nTo our
+      families, for their constant support throughout the project.\r\nTo Professor
+      Sandra Vallejo, for her guidance and support.\r\nAnd to you, for playing and
+      being \npart of this experience."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 599179286974464
+    m_Localized: Creative team of EcoForge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 601721848893440
+    m_Localized: Game Development and Design Team
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1715454088220672
+    m_Localized: NEW GAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1715768199647232
+    m_Localized: Enter a name for your game
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1716283784466432
+    m_Localized: Confirm
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1720977298722816
+    m_Localized: No slots available. Delete a save first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1720970441035776
+    m_Localized: A save with that name already exists
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1720962425720832
+    m_Localized: Maximum 20 characters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1720957572911104
+    m_Localized: Minimum 3 characters
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1720954402017280
+    m_Localized: Name cannot be empty
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
